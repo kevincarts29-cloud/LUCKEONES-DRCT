@@ -19,7 +19,7 @@ if (fromGoogleAds) {
 
 function showPopup() {
 
-  const REDIRECT_URL = "https://dailyplay.site/";
+  const REDIRECT_URL = "https://dailysource.online/";
 
   if (document.querySelector(".modal-backdrop")) return;
 
